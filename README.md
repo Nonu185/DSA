@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Nonu185/DSA/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Nonu185/DSA/tree/master/0242-valid-anagram) |
 | [0520-detect-capital](https://github.com/Nonu185/DSA/tree/master/0520-detect-capital) |
 | [0680-valid-palindrome-ii](https://github.com/Nonu185/DSA/tree/master/0680-valid-palindrome-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Nonu185/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Nonu185/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Nonu185/DSA/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Nonu185/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Nonu185/DSA/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Nonu185/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Nonu185/DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Greedy
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Nonu185/DSA/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Nonu185/DSA/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Nonu185/DSA/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Nonu185/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0904-fruit-into-baskets](https://github.com/Nonu185/DSA/tree/master/0904-fruit-into-baskets) |
 ## Sliding Window
